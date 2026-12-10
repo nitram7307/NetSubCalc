@@ -1,8 +1,8 @@
 import argparse
-from models import SubnetRequest, VlsmReport
+from netsub.models import SubnetRequest, VlsmReport
 from storage import load_requests_json, save_report_csv, save_report_json
-from validators import ValidationError
-from vlsm_engine import VlsmAllocator
+from netsub.validators import ValidationError
+from netsub.vlsm_engine import VlsmAllocator
 
 
 def parse_inline_subnets(raw_spec: str) -> list[SubnetRequest]:
